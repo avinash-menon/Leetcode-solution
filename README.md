@@ -28,4 +28,16 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/avinash-menon/Leetcode-solution/tree/master/0268-missing-number) |
+## String
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/avinash-menon/Leetcode-solution/tree/master/0020-valid-parentheses) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/avinash-menon/Leetcode-solution/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/avinash-menon/Leetcode-solution/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
