@@ -15,6 +15,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/avinash-menon/Leetcode-solution/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/avinash-menon/Leetcode-solution/tree/master/0009-palindrome-number) |
 | [0268-missing-number](https://github.com/avinash-menon/Leetcode-solution/tree/master/0268-missing-number) |
 ## Binary Search
@@ -41,4 +42,12 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/avinash-menon/Leetcode-solution/tree/master/0020-valid-parentheses) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/avinash-menon/Leetcode-solution/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/avinash-menon/Leetcode-solution/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
