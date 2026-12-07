@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/avinash-menon/Leetcode-solution/tree/master/0001-two-sum) |
+| [0004-median-of-two-sorted-arrays](https://github.com/avinash-menon/Leetcode-solution/tree/master/0004-median-of-two-sorted-arrays) |
 | [0268-missing-number](https://github.com/avinash-menon/Leetcode-solution/tree/master/0268-missing-number) |
 ## Hash Table
 |  |
@@ -21,6 +22,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/avinash-menon/Leetcode-solution/tree/master/0004-median-of-two-sorted-arrays) |
 | [0268-missing-number](https://github.com/avinash-menon/Leetcode-solution/tree/master/0268-missing-number) |
 ## Bit Manipulation
 |  |
@@ -50,4 +52,8 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/avinash-menon/Leetcode-solution/tree/master/0002-add-two-numbers) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/avinash-menon/Leetcode-solution/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->
