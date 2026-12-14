@@ -23,6 +23,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/avinash-menon/Leetcode-solution/tree/master/0002-add-two-numbers) |
+| [0007-reverse-integer](https://github.com/avinash-menon/Leetcode-solution/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/avinash-menon/Leetcode-solution/tree/master/0009-palindrome-number) |
 | [0268-missing-number](https://github.com/avinash-menon/Leetcode-solution/tree/master/0268-missing-number) |
 ## Binary Search
