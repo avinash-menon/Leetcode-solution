@@ -16,6 +16,7 @@
 | [0162-find-peak-element](https://github.com/avinash-menon/Leetcode-solution/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/avinash-menon/Leetcode-solution/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/avinash-menon/Leetcode-solution/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/avinash-menon/Leetcode-solution/tree/master/0875-koko-eating-bananas) |
 ## Hash Table
 |  |
 | ------- |
@@ -40,6 +41,7 @@
 | [0162-find-peak-element](https://github.com/avinash-menon/Leetcode-solution/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/avinash-menon/Leetcode-solution/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/avinash-menon/Leetcode-solution/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/avinash-menon/Leetcode-solution/tree/master/0875-koko-eating-bananas) |
 ## Bit Manipulation
 |  |
 | ------- |
