@@ -10,6 +10,7 @@
 | [0014-longest-common-prefix](https://github.com/avinash-menon/Leetcode-solution/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/avinash-menon/Leetcode-solution/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/avinash-menon/Leetcode-solution/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/avinash-menon/Leetcode-solution/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/avinash-menon/Leetcode-solution/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/avinash-menon/Leetcode-solution/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/avinash-menon/Leetcode-solution/tree/master/0035-search-insert-position) |
@@ -84,6 +85,7 @@
 | ------- |
 | [0015-3sum](https://github.com/avinash-menon/Leetcode-solution/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/avinash-menon/Leetcode-solution/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/avinash-menon/Leetcode-solution/tree/master/0027-remove-element) |
 ## Sliding Window
 |  |
 | ------- |
