@@ -26,6 +26,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/avinash-menon/Leetcode-solution/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/avinash-menon/Leetcode-solution/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/avinash-menon/Leetcode-solution/tree/master/0013-roman-to-integer) |
 | [0268-missing-number](https://github.com/avinash-menon/Leetcode-solution/tree/master/0268-missing-number) |
 ## Math
 |  |
@@ -33,6 +34,7 @@
 | [0002-add-two-numbers](https://github.com/avinash-menon/Leetcode-solution/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/avinash-menon/Leetcode-solution/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/avinash-menon/Leetcode-solution/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/avinash-menon/Leetcode-solution/tree/master/0013-roman-to-integer) |
 | [0268-missing-number](https://github.com/avinash-menon/Leetcode-solution/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
@@ -59,6 +61,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/avinash-menon/Leetcode-solution/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/avinash-menon/Leetcode-solution/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/avinash-menon/Leetcode-solution/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/avinash-menon/Leetcode-solution/tree/master/0020-valid-parentheses) |
 ## Stack
