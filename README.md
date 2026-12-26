@@ -36,6 +36,7 @@
 | [0009-palindrome-number](https://github.com/avinash-menon/Leetcode-solution/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/avinash-menon/Leetcode-solution/tree/master/0013-roman-to-integer) |
 | [0268-missing-number](https://github.com/avinash-menon/Leetcode-solution/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/avinash-menon/Leetcode-solution/tree/master/0319-bulb-switcher) |
 ## Binary Search
 |  |
 | ------- |
@@ -107,4 +108,8 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/avinash-menon/Leetcode-solution/tree/master/0011-container-with-most-water) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/avinash-menon/Leetcode-solution/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
