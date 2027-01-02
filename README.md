@@ -30,6 +30,7 @@
 | [0013-roman-to-integer](https://github.com/avinash-menon/Leetcode-solution/tree/master/0013-roman-to-integer) |
 | [0242-valid-anagram](https://github.com/avinash-menon/Leetcode-solution/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/avinash-menon/Leetcode-solution/tree/master/0268-missing-number) |
+| [1796-second-largest-digit-in-a-string](https://github.com/avinash-menon/Leetcode-solution/tree/master/1796-second-largest-digit-in-a-string) |
 ## Math
 |  |
 | ------- |
@@ -72,6 +73,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/avinash-menon/Leetcode-solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/avinash-menon/Leetcode-solution/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/avinash-menon/Leetcode-solution/tree/master/0242-valid-anagram) |
+| [1796-second-largest-digit-in-a-string](https://github.com/avinash-menon/Leetcode-solution/tree/master/1796-second-largest-digit-in-a-string) |
 ## Stack
 |  |
 | ------- |
